@@ -1,0 +1,8 @@
+1. What is the output of typeof NaN in JavaScript? 
+A) "nan" 
+B) "undefined" 
+C) "number"   
+D) "object"
+
+Option (C) 
+Explanation:
