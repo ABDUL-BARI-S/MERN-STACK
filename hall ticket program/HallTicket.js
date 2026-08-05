@@ -4,10 +4,7 @@ let batch = userInput.slice(4,6);
 let department = userInput.slice(6,9);
 let rollno = userInput.slice(9,12);
 
-// console.log('College Code:',collegeCode);
-// console.log('Batch:',batch);
-// console.log('Department:',department);
-// console.log('Roll Number:',rollno);
+
 
 switch (collegeCode) {
             case "1605":
